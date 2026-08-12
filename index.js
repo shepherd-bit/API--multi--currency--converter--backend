@@ -110,3 +110,5 @@ app.get('/api/popular', async (req, res) => {
 app.listen(PORT, () => {
     console.log(`🚀 Currency backend runner spinning live on port ${PORT}`);
 });
+
+module.exports = app;
