@@ -111,4 +111,4 @@ app.listen(PORT, () => {
     console.log(`🚀 Currency backend runner spinning live on port ${PORT}`);
 });
 
-module.exports = app;
+export default app;
